@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form autocomplete="off" , class="form">
+      <p title="Title">Register</p>
+      <p class="message">Signup for our App</p>
+
+        <div class="form-group">
+            <label>
+            <input type="text" required />
+            <span>First Name</span>
+            </label>
+            <label>
+            <input type="text" required />
+            <span>Last Name</span>
+            </label>
+        </div>
+
+        <label>
+            <input type="text" required />
+            <span>Email</span>
+        </label>
+
+        <label>
+            <input type="text" id="Password" required />
+            <span>Password</span>
+            <span class="icon" id="togglePassword">
+                <i class = "far fa-eye-slash"></i>
+            </span>
+        </label>
+        
+        <label>
+            <input type="text" id="ConfirmPassword" required />
+            <span>Confirm Password</span>
+            <span class="icon" id="togglePasswordConfirm">
+                <i class = "far fa-eye-slash"></i>
+            </span>
+        </label>
+
+        <button class="submit">
+            Submit
+        </button>
+
+        <p class="SignIn">
+            Already have an account ?
+            <a href="#">SignIn</a>
+        </p>
+
+    </form>
+    <script src="script.js"></script>
+  </body>
+</html>
